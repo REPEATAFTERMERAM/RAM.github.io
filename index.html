@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Repeat After Me</title>
+
+  <style>
+    body {
+      background: black;
+      color: white;
+      font-family: monospace;
+      text-align: center;
+      padding-top: 40px;
+    }
+
+    a {
+      color: red;
+      text-decoration: none;
+      font-size: 18px;
+    }
+
+    input {
+      background: black;
+      color: white;
+      border: 1px solid white;
+      padding: 10px;
+      width: 220px;
+      text-align: center;
+      font-size: 16px;
+      margin-top: 30px;
+    }
+
+    button {
+      background: black;
+      color: white;
+      border: 1px solid white;
+      padding: 10px 20px;
+      margin-top: 15px;
+      cursor: pointer;
+    }
+
+    #msg {
+      margin-top: 20px;
+      color: red;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- LINK ARRIBA -->
+  <a href="https://youtu.be/C4AGQmr6wnA"_blank">WATCH</a>
+
+  <h2>LISTEN</h2>
+
+  <p>Key:</p>
+  <input id="key" type="password" autocomplete="off">
+  <br>
+  <button onclick="checkKey()">ENTER</button>
+
+  <div id="msg"></div>
+
+  <script>
+    function checkKey() {
+      const key = document.getElementById("key").value.trim();
+      const msg = document.getElementById("msg");
+
+      if (key === "parrot") {
+        window.location.href = "secret.html";
+      } else {
+        msg.textContent = "Wrong key";
+      }
+    }
+  </script>
+
+</body>
+</html>
